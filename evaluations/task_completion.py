@@ -7,7 +7,7 @@ sys.path.insert(
     str(Path(__file__).resolve().parents[1] / "agent")
 )
 
-from agent import agent
+from agents import agent
 from dataset import dataset
 from model import eval_model
 
