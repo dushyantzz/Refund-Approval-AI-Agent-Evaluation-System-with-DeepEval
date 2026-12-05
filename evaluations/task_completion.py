@@ -4,10 +4,10 @@ from uuid import uuid4
 
 sys.path.insert(
     0,
-    str(Path(__file__).resolve().parents[1] / "agent")
+    str(Path(__file__).resolve().parents[1] / "agents")
 )
 
-from agents import agent
+from agent import agent
 from dataset import dataset
 from model import eval_model
 

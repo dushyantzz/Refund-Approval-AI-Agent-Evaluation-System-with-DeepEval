@@ -6,4 +6,8 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "deepeval>=4.3.7",
+    "google-genai>=3.7.0",
+    "langchain>=1.5.2",
+    "langchain-google-genai>=4.5.4",
+    "langgraph>=1.2.25",
 ]
