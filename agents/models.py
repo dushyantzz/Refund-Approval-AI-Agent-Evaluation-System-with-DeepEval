@@ -13,5 +13,8 @@ model = init_chat_model(
     api_key=os.environ["GOOGLE_API_KEY"],
 )
 
-response = model.invoke("tell me something about the sun in 2 sentences")
-print(response.content)
+if __name__ == "__main__":
+    # Quick smoke test - only runs when this file is executed directly,
+    # NOT when imported by agent.py
+    response = model.invoke("tell me something about the sun in 2 sentences")
+    print(response.content)
